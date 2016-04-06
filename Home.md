@@ -11,4 +11,4 @@ Version 2.0.0 Release Timeline
 - *TBD*: Taylor solicits feedback/review on Twitter.
 - *TBD*: Taylor does an internal audit.
 - *TBD*: Taylor coordinates with external auditors.
-- *TBD*: Taylor follows the release process and v2.0.0 ships.
+- **TBD: Release Day. Taylor follows the release process and v2.0.0 ships.**
